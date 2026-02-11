@@ -1,0 +1,7 @@
+{
+  "description": "TalentStream AI - Voice-first candidate screening platform.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "name": "TalentStream AI"
+}
